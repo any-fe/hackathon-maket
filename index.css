@@ -1,0 +1,437 @@
+@font-face {
+    font-family: 'Raleway';
+    src: url('fonts/Raleway.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Raleway Bold';
+    src: url('fonts/RalewayBold.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Raleway Regular';
+    src: url('fonts/RalewayRegular.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Manrope';
+    src: url('fonts/Manrope.ttf') format('truetype');
+}
+
+
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.logo-png {
+    width: 154px;
+}
+
+.nav-link {
+    font-family: 'Raleway';
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 15px;
+    letter-spacing: 0px;
+}
+
+.button-register {
+    width: 181px;
+    height: 60px;
+    background-color: #FFCE31;
+    border-radius: 100px;
+    border: none;
+    font-family: 'Raleway Bold';
+    font-size: 18px;
+    line-height: 24px;
+    letter-spacing: 0%;
+}
+
+line {
+    width: 100%;
+    height: 0px;
+    border: 1px solid #A8A8A8;
+}
+
+.left-section-titile {
+    font-family: 'Raleway Bold';
+    font-weight: 700;
+    font-size: 75px;
+    line-height: 86px;
+    letter-spacing: 0px;
+    color: #000000;
+}
+
+.left-section-text {
+    font-family: 'Raleway Regular';
+    font-weight: 400;
+    font-size: 20px;
+    font-style: Regular;
+    letter-spacing: 0px;
+    color: #000000;
+}
+
+.email-input {
+    width: 350px;
+    height: 58px;
+    border: none;
+    border-radius: 40px;
+    background-color: #F5F5F5;
+    outline: none;
+}
+
+.email-input::placeholder {
+    font-family: 'Raleway';
+    font-weight: 400;
+    font-size: 20px;
+    letter-spacing: 0%;
+    color: #717171;
+}
+
+.started-button {
+    width: 150px;
+    height: 58px;
+    background-color: #FFCE31;
+    font-family: 'Raleway Bold';
+    font-size: 16px;
+    border: none;
+    letter-spacing: 0%;
+    color: #000000;
+    border-radius: 40px;
+}
+
+.left-img {
+    height: 613px;
+}
+
+.pic-png {
+
+    height: 60px;
+}
+
+.png-logo {
+    width: 100px;
+    height: 30px;
+}
+
+.visa-logo {
+    width: 60px;
+    height: 18px;
+}
+
+.left-sec-text {
+    font-family: 'Raleway Bold';
+    font-size: 52px;
+    line-height: 72px;
+    font-weight: 700;
+    letter-spacing: 0%;
+}
+
+.right-sec-text {
+    font-family: 'Raleway Regular';
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 36px;
+    color: #000000;
+    letter-spacing: 0px;
+}
+
+.sec-img {
+    max-width: 100%;
+}
+
+.iphone-sec {
+    height: 874px;
+    background-color: #FFF0BF;
+    border-radius: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 0px 88px;
+}
+
+.iphone-img {
+    width: 100%;
+    height: 700px;
+}
+
+.iphone-sec-title {
+    font-family: 'Raleway Bold';
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 42px;
+    letter-spacing: 0%;
+    color: #000000;
+}
+
+.iphone-sec-text {
+    font-family: 'Raleway Regular';
+    font-size: 1p7x;
+    letter-spacing: 0%;
+    line-height: 20px;
+}
+
+.learn-title {
+    font-family: 'Raleway Bold';
+    font-weight: 700;
+    font-size: 60px;
+    letter-spacing: 0%;
+}
+
+.learn-text {
+    font-size: 18px;
+    line-height: 20px;
+    letter-spacing: 0%;
+    font-family: 'Raleway Regular';
+    font-weight: 400;
+}
+
+.k-title {
+    font-family: 'Manrope';
+    font-weight: bold;
+    font-size: 66px;
+    letter-spacing: -4%;
+    line-height: 90px;
+}
+
+.day-text {
+    font-family: 'Raleway Regular';
+    color: #000000;
+    font-size: 18px;
+    letter-spacing: 0%;
+    line-height: 20px;
+}
+
+.apstore-png {
+    width: 200px;
+    height: 80px;
+}
+
+.langua-card {
+    width: 100%;
+    height: 600px;
+    padding: 0px 450px;
+    background-color: #FFCE31;
+}
+
+.download-title {
+    font-family: 'Raleway Bold';
+    font-weight: 700;
+    font-size: 60px;
+    letter-spacing: 0%;
+    line-height: 80px;
+    color: #000000;
+}
+
+.verbalize {
+    font-family: 'Raleway Bold';
+    font-weight: 700;
+    font-size: 25px;
+    line-height: 30px;
+    letter-spacing: 0%;
+}
+
+button:hover {
+    background-color: #3c3c3c;
+    color: #fff;
+}
+
+.terms-text {
+    font-family: 'Raleway Regular';
+    font-weight: 400;
+    font-size: 20px;
+    letter-spacing: 0%;
+    line-height: 25px;
+}
+
+
+@media (max-width: 992px) {
+    .left-section-titile {
+        font-size: 52px;
+        line-height: 62px;
+    }
+
+    .left-img {
+        height: auto;
+        max-height: 450px;
+    }
+
+    .iphone-sec {
+        height: auto;
+        padding: 40px 40px;
+        margin-left: 0 !important;
+    }
+
+    .iphone-img {
+        height: auto;
+    }
+
+    .langua-card {
+        padding: 0px 80px;
+        height: auto;
+        padding-bottom: 60px;
+    }
+
+    .download-title {
+        font-size: 44px;
+        line-height: 60px;
+    }
+
+    .left-sec-text {
+        font-size: 40px;
+        line-height: 56px;
+    }
+
+    .learn-title {
+        font-size: 44px;
+    }
+
+    .k-title {
+        font-size: 50px;
+    }
+}
+
+@media (max-width: 768px) {
+    .left-section-titile {
+        font-size: 36px;
+        line-height: 46px;
+    }
+
+    .left-section-text {
+        font-size: 16px;
+    }
+
+    .email-input {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .started-button {
+        width: 130px;
+    }
+
+    .left-img {
+        height: auto;
+        max-height: 350px;
+    }
+
+    .iphone-sec {
+        padding: 30px 24px;
+        height: auto;
+    }
+
+    .iphone-img {
+        height: auto;
+    }
+
+    .iphone-sec-title {
+        font-size: 28px;
+    }
+
+    .left-sec-text {
+        font-size: 32px;
+        line-height: 44px;
+    }
+
+    .right-sec-text {
+        font-size: 16px;
+        line-height: 28px;
+    }
+
+    .learn-title {
+        font-size: 32px;
+        line-height: 42px;
+    }
+
+    .learn-text {
+        font-size: 16px;
+    }
+
+    .k-title {
+        font-size: 42px;
+        line-height: 60px;
+    }
+
+    .day-text {
+        font-size: 16px;
+    }
+
+    .langua-card {
+        padding: 40px 24px 60px;
+        height: auto;
+    }
+
+    .download-title {
+        font-size: 30px;
+        line-height: 44px;
+    }
+
+    .apstore-png {
+        width: 160px;
+        height: 65px;
+    }
+
+    .button-register {
+        width: 150px;
+        height: 50px;
+        font-size: 16px;
+    }
+
+    .logo-png {
+        width: 120px;
+    }
+
+    .terms-text {
+        font-size: 16px;
+    }
+
+    .verbalize {
+        font-size: 20px;
+    }
+
+    .pic-png {
+        height: 45px;
+    }
+
+    .png-logo {
+        width: 75px;
+        height: 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    .left-section-titile {
+        font-size: 28px;
+        line-height: 38px;
+    }
+
+    .email-input {
+        width: 100%;
+    }
+
+    .langua-card {
+        padding: 30px 16px 50px;
+    }
+
+    .download-title {
+        font-size: 24px;
+        line-height: 36px;
+    }
+
+    .iphone-sec {
+        padding: 24px 16px;
+    }
+
+    .learn-title {
+        font-size: 26px;
+        line-height: 36px;
+    }
+
+    .k-title {
+        font-size: 36px;
+        line-height: 50px;
+    }
+}
